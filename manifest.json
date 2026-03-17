@@ -1,0 +1,17 @@
+{
+	"name": "Terminal",
+	"description": "a spicetify theme that mimics a terminal interface",
+	"preview": "Terminal/screenshots/terminal.jpg",
+	"readme": "Terminal/README.md",
+	"usercss": "Terminal/user.css",
+	"schemes": "Terminal/color.ini",
+	"authors": [
+		{
+			"name": "rydooper",
+			"url": "https://github.com/rydooper"
+		}
+	],
+	"tags": [
+		"dark"
+	]
+}
